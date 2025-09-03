@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>絵本閲覧サイト</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="site-title">TAKASHINO RIKIMARU</h1>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section class="book-section">
+          <div class="book-card clickable" onclick="openBookPage()">
+            <div class="book-cover-kakutasu"></div>
+            <div class="book-info">
+              <h2 class="book-title">カクタスさんの灯</h2>
+              <p class="book-author">絵本</p>
+              <p class="book-description">
+                （仮の文章）<br />砂漠の真ん中に住む小さなサボテンのカクタスさんのお話。
+                夜になると美しい光を放ち、迷子になった旅人たちを導く心温まる物語です。
+              </p>
+              <div class="book-actions">
+                <button class="btn btn-primary" onclick="openBookPage()">
+                  作品を見る
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="book-section">
+          <div class="book-card">
+            <div class="book-cover-zerokaraichie"></div>
+            <div class="book-info">
+              <h2 class="book-title">ゼロカライチヘ</h2>
+              <p class="book-author">短編漫画</p>
+              <p class="book-description">
+                森の中で繰り広げられる小さな動物たちの心温まる冒険物語。
+                友情、勇気、そして自然の美しさを描いた絵本です。
+              </p>
+              <div class="book-actions">
+                <button class="btn btn-primary" onclick="openBook()">
+                  作品を見る（まだ空です）
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Takashino RIkimaru</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
